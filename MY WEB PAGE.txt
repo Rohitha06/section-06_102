@@ -1,0 +1,24 @@
+<html>
+
+<head>
+<title> MY WEBSITE </title>
+</head>
+<body>
+
+
+<table border="1" align="center" bgcolor="red" cellspacing="8">
+
+<tr><td>1<td><td>4</td></tr>
+<tr><td>2<td><td>5</td></tr>
+<tr><td>3<td><td>6</td></tr>
+
+
+</table>
+username : <input type="text"> <br>
+password : <input type="password"> <br>
+Male : <input type="checkbox"> <br>
+Female : <input type="checkbox"> <br>
+<input textarea rows="200" cols="50">
+</body>
+
+</html>
